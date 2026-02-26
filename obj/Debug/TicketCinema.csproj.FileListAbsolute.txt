@@ -1,0 +1,14 @@
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.csproj.AssemblyReference.cache
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\App.g.cs
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema_MarkupCompile.cache
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\bin\Debug\TicketCinema.exe.config
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\bin\Debug\TicketCinema.exe
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\bin\Debug\TicketCinema.pdb
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.g.resources
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.Properties.Resources.resources
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.csproj.GenerateResource.cache
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.exe
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\TicketCinema.pdb
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\MoviesBookingPage.g.cs
+C:\Users\Windows 11\source\repos\TicketCinema\TicketCinema\obj\Debug\MoviesBookingPage.baml
